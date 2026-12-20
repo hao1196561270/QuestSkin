@@ -5,7 +5,7 @@
 [![WoW](https://img.shields.io/badge/WoW-Midnight%2012.1-ffcc00)](https://warcraft.wiki.gg/wiki/Patch_12.1.0)
 [![Interface](https://img.shields.io/badge/Interface-120100-blue)](https://warcraft.wiki.gg/wiki/TOC_format)
 [![Version](https://img.shields.io/badge/Version-0.0.1-lightgrey)](https://github.com/hao1196561270/QuestSkin/releases/tag/v0.0.1)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Lua](https://img.shields.io/badge/Lua-5.1-2C2D72)](https://www.lua.org/)
 
 QuestSkin 完全重绘替代暴雪默认的 `ObjectiveTrackerFrame`（任务/成就/世界任务等追踪框），不做任何数值增强，**v0.0.1 预览版 · v1.0 目标严格纯美化**。地图打开时自动隐藏，避免与世界地图重叠。
@@ -171,7 +171,7 @@ QuestSkin/
 ├── .pkgmeta               # CurseForge/Wago 打包配置
 ├── .github/workflows/release.yml  # tag v* 自动打包发布
 ├── .luacheckrc / .stylua.toml    # 质量门槛
-├── LICENSE                # MIT
+├── LICENSE                # MITNC-1.0
 └── README.md
 ```
 
